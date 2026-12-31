@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>東京冬日之旅 2027 ❄️</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'PingFang HK', 'Helvetica Neue', Helvetica, Arial, sans-serif; background-color: #f3f4f6; }
+    </style>
+</head>
+<body class="pb-12">
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-purple-600 to-blue-600 text-white p-8 shadow-lg rounded-b-3xl">
+        <h1 class="text-3xl font-bold text-center mb-3"><i class="fa-solid fa-snowflake mr-2"></i>東京冬日之旅 2027</h1>
+        <p class="text-center text-blue-100 text-lg"><i class="fa-regular fa-calendar mr-2"></i>1月7日 (四) - 1月11日 (一)</p>
+        <div class="mt-4 bg-white/20 rounded-xl p-3 text-center backdrop-blur-sm">
+            <p class="text-white font-medium"><i class="fa-solid fa-hotel mr-2"></i>住宿：KOKO HOTEL Premier Tokyo Bay Makuhari</p>
+        </div>
+    </header>
+
+    <!-- Plan 2.0 Content -->
+    <div class="max-w-md mx-auto mt-8 px-4 space-y-6">
+        
+        <!-- Day 1 -->
+        <div class="bg-white rounded-2xl shadow-md p-5 border-l-4 border-purple-500 relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-purple-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">Day 1</div>
+            <h2 class="text-xl font-bold text-gray-800 mb-4 mt-2">7/1 (四) - 抵達與木更津血拼</h2>
+            <ul class="space-y-4 text-gray-600">
+                <li class="flex items-start"><i class="fa-solid fa-plane-arrival text-purple-500 w-6 mt-1"></i> <span><b>07:05</b> 抵達成田 T2</span></li>
+                <li class="flex items-start"><i class="fa-solid fa-hotel text-purple-500 w-6 mt-1"></i> <span>Check-in 酒店放低行李</span></li>
+                <li class="flex items-start"><i class="fa-solid fa-bag-shopping text-purple-500 w-6 mt-1"></i> <span><b>09:30 - 17:00</b> 木更津 Outlet<br><span class="text-sm text-gray-500">玩到大約 17:00 離開，可經東京車站轉車</span></span></li>
+                <li class="flex items-start"><i class="fa-solid fa-utensils text-purple-500 w-6 mt-1"></i> <span><b>晚餐：涮乃葉</b> (銀座 Marronnier Gate 2)<br>
+                    <span class="text-sm text-gray-500">營業時間：11:00～23:00</span><br>
+                    <span class="text-xs text-red-500 font-medium bg-red-50 px-2 py-1 rounded mt-1 inline-block">*注意：22:00後加10%深夜費，雪蟹限量賣完就冇</span>
+                </span></li>
+                <li class="flex items-start"><i class="fa-solid fa-city text-purple-500 w-6 mt-1"></i> <span>東京市區：新宿/原宿 (Optional)</span></li>
+            </ul>
+        </div>
+
+        <!-- Day 2 -->
+        <div class="bg-white rounded-2xl shadow-md p-5 border-l-4 border-blue-500 relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-blue-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">Day 2</div>
+            <h2 class="text-xl font-bold text-gray-800 mb-4 mt-2">8/1 (五) - 迪士尼海洋</h2>
+            <div class="bg-blue-50 rounded-xl p-4 flex items-center justify-center border border-blue-100">
+                <i class="fa-solid fa-water text-blue-500 text-2xl mr-3"></i>
+                <span class="font-bold text-blue-700 text-lg">TOKYO DISNEY SEA (9:00 - 21:00)</span>
+            </div>
+        </div>
+
+        <!-- Day 3 -->
+        <div class="bg-white rounded-2xl shadow-md p-5 border-l-4 border-indigo-500 relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-indigo-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">Day 3</div>
+            <h2 class="text-xl font-bold text-gray-800 mb-4 mt-2">9/1 (六) - 輕井澤冰雪體驗</h2>
+            <ul class="space-y-4 text-gray-600">
+                <li class="flex items-start"><i class="fa-solid fa-snowflake text-indigo-500 w-6 mt-1"></i> <span class="font-bold text-indigo-600">輕井澤睇雪 (必戴手套和針織帽)</span></li>
+                
+                <li class="flex items-start"><i class="fa-solid fa-leaf text-indigo-500 w-6 mt-1"></i> 
+                    <div>
+                        <b>摘士多啤梨：</b><a href="https://reserva.be/gardenfarm" class="text-blue-500 underline" target="_blank">Karuizawa Garden Farm</a><br>
+                        <span class="text-sm text-gray-500">已預約 14:00 (¥3800/30mins 或 ¥4300/40mins)</span><br>
+                        <div class="bg-gray-50 p-2 rounded mt-1 text-xs border border-gray-200">
+                            🚆 13:20 輕井澤町上車 ➔ 13:37 落車 (快車)<br>
+                            🚆 14:55 下発地上車 ➔ 15:15 落車 (慢車)
+                        </div>
+                    </div>
+                </li>
+                
+                <li class="flex items-start"><i class="fa-solid fa-bowl-food text-indigo-500 w-6 mt-1"></i> 
+                    <span><b>午餐 (蕎麥麵)：</b><br>
+                    a. 川上庵輕井澤本店<br>
+                    b. 鍵本屋 (中輕井澤車站旁人氣店)</span>
+                </li>
+                
+                <li class="flex items-start"><i class="fa-solid fa-camera text-indigo-500 w-6 mt-1"></i> <span>雲場池打卡</span></li>
+                
+                <li class="flex items-start"><i class="fa-solid fa-fire text-indigo-500 w-6 mt-1"></i> 
+                    <span><b>晚餐 (燒肉)：</b><br>
+                    a. 王道極品和牛燒肉 Ushi Yaki no Tomo (¥13200/pp)<br>
+                    b. 寶來苑 輕井澤店 (可散叫)</span>
+                </li>
+                
+                <li class="flex items-start"><i class="fa-solid fa-person-skating text-indigo-500 w-6 mt-1"></i> 
+                    <span><b>KERA-IKE 滑冰場 / 星塵溜冰場</b><br>
+                    <span class="text-sm text-gray-500">日落後至 18:30 (最後入場 17:30) | ¥2,400</span><br>
+                    <span class="text-sm text-gray-500">✨ 星塵冰場燈光秀</span></span>
+                </li>
+                
+                <li class="flex items-start"><i class="fa-solid fa-star text-indigo-500 w-6 mt-1"></i> 
+                    <span><b>星空之丘觀星 Tour</b> (18:15-19:15)<br>
+                    <a href="https://www.wildlife-picchio.com/tours/starfall-stargazing-tour/" class="text-blue-500 underline text-sm" target="_blank">預約連結</a> <span class="text-sm text-gray-500">| ¥2,800</span></span>
+                </li>
+                
+                <li class="flex items-start"><i class="fa-solid fa-train text-indigo-500 w-6 mt-1"></i> <span><b>20:30</b> 準備離開 ➔ 約 <b>23:30</b> 返到酒店</span></li>
+            </ul>
+        </div>
+
+        <!-- Day 4 -->
+        <div class="bg-white rounded-2xl shadow-md p-5 border-l-4 border-pink-500 relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-pink-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">Day 4</div>
+            <h2 class="text-xl font-bold text-gray-800 mb-4 mt-2">10/1 (日) - 迪士尼樂園</h2>
+            <div class="bg-pink-50 rounded-xl p-4 flex items-center justify-center border border-pink-100">
+                <i class="fa-brands fa-fort-awesome text-pink-500 text-2xl mr-3"></i>
+                <span class="font-bold text-pink-600 text-lg">TOKYO DISNEYLAND (9:00 - 21:00)</span>
+            </div>
+        </div>
+
+        <!-- Day 5 -->
+        <div class="bg-white rounded-2xl shadow-md p-5 border-l-4 border-teal-500 relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-teal-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">Day 5</div>
+            <h2 class="text-xl font-bold text-gray-800 mb-4 mt-2">11/1 (一) - 幕張最後衝刺與回程</h2>
+            <ul class="space-y-4 text-gray-600">
+                <li class="flex items-start"><i class="fa-solid fa-cart-shopping text-teal-500 w-6 mt-1"></i> <span>AEON 幕張新都心店 (全日第二大)</span></li>
+                <li class="flex items-start"><i class="fa-solid fa-bag-shopping text-teal-500 w-6 mt-1"></i> <span>三井 Outlet 幕張 (酒店隔離 10:00-20:00)</span></li>
+                <li class="flex items-start"><i class="fa-solid fa-utensils text-teal-500 w-6 mt-1"></i> 
+                    <span><b>午餐：燒肉Motobi 本店</b><br>
+                    <a href="https://tabelog.com/tw/chiba/A1201/A120102/12042136/dtlmenu/" class="text-blue-500 underline text-sm" target="_blank">Tabelog 連結</a><br>
+                    <span class="text-sm text-gray-500">營業時間：11:30-14:30 (L.O. 14:00)</span></span>
+                </li>
+                <li class="flex items-start"><i class="fa-solid fa-train text-teal-500 w-6 mt-1"></i> <span><b>15:45</b> 左右出發去機場</span></li>
+                <li class="flex items-start"><i class="fa-solid fa-plane-arrival text-teal-500 w-6 mt-1"></i> <span><b>17:00</b> 抵達機場</span></li>
+                <li class="flex items-start"><i class="fa-solid fa-plane-departure text-teal-500 w-6 mt-1"></i> <span class="font-bold text-teal-700">19:00 起飛返港 ✈️</span></li>
+            </ul>
+        </div>
+        
+        <div class="text-center text-gray-400 text-sm mt-8 pb-4">
+            <p>祝旅途愉快！Have a nice trip!</p>
+        </div>
+    </div>
+
+</body>
+</html>
+
